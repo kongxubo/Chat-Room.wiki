@@ -1,8 +1,7 @@
 ### case2：聊天室
 
 ##### 第一步：完成界面搭建。
-
-<img src="C:\Users\kongxubo\Desktop\聊天室.png" alt="聊天室" style="zoom:75%;" />
+![](https://github.com/kongxubo/Chat-Room/blob/main/%E8%81%8A%E5%A4%A9%E5%AE%A4.png)
 
 ->  窗体：JFrame           ->  窗体标题：title           ->文本域：JTextArea           
 
@@ -37,7 +36,6 @@ Client客户端（B）
 4. 自己文本框内也需要显示
 5. 发送
 6. 清空文本框内容
-
 
 
 
